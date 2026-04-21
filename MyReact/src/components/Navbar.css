@@ -1,0 +1,18 @@
+.body{
+    background-color: #ccc;
+}
+
+.icon{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0 1.5rem 0 1rem;
+}
+.icon h1{
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+}
+#icone{
+    font-size: 2rem;
+}
