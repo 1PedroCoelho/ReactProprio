@@ -1,0 +1,21 @@
+.principal{
+    background-color: darkcyan;
+    width: 78%;
+}
+.cardbox
+{
+    background-color: whitesmoke;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 10px 0 0 0;
+    justify-content: center;
+}
+.card{
+    margin: 5px;
+    box-sizing: border-box;
+    padding: 10px;
+    border-radius: 7px;
+    border: 2px solid gray;
+    background-color: lightblue;
+    width:30%;
+}
